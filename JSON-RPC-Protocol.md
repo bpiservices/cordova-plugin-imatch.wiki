@@ -13,10 +13,3 @@ The communication with the iMatch device is based on the [JSON-RPC](https://en.w
 * `device` - A string with the name of the device which sends this response. i.e. 'sys'
 * `method` - A string with the name of the invoked method. i.e. 'datetime'
 * `data` - A string containing the data returned by the invoked method. i.e. '1'
-
-### Devices
-* `sys` - The main iMatch device. Provides the following functions:
-    * `datetime` returns the current datetime of the iMatch when `params` is left empty. **Needs to be set on startup!**
-        The datetime format is an 8-tuple: (year, month, day, weekday, hours, minutes, seconds, subseconds)
-    * `echo` returns the supplied `params` as `data` in the response.
- 
