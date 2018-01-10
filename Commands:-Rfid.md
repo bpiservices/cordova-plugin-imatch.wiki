@@ -1,4 +1,4 @@
-### Fingerprint module
+### RFID Reader
 The iMatch device contains the NXP PN7120 NFC controller.
 
 ### Commands
