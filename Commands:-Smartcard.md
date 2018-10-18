@@ -3,7 +3,7 @@ The iMatch device contains the NXP AN10207 Smartcardreader.
 
 ### Commands
 * device: `scr` method: `power_on` params: empty *Powers on the scr*
-* device: `scr` method: `c_apdu` params: `new byte[] {0x60, 0x00, 0x00, 0x69, 0x09}` *Powers on the card*
+* device: `scr` method: `c_apdu` params: `YAAAaQk=` *Powers on the card*
 * device: `scr` method: `power_off` params: empty
 * device: `nfc` method: `c_apdu` params: base64 encoded APDU command. Response: base64 encoded APDU response. 
 
