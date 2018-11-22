@@ -2,7 +2,7 @@
 The iMatch device contains the NXP AN10207 Smartcardreader.
 
 ### Commands
-* device: `scr` method: `power_on` params (optional): readKnownATRs. *Powers on the scr*. If params is set to "readKnownATRs", the card is powered on when inserted and if the ATR is known, the data on the card is returned via notifications in five steps; ID, person, address, certificate, photo.
+* device: `scr` method: `power_on` params: `readKnownATRs` (optional). *Powers on the scr*. If params is set to `readKnownATRs`, the card is powered on when inserted and if the ATR is known, the data on the card is returned via notifications in five steps; ID, person, address, certificate, photo.
 * device: `scr` method: `c_apdu` params: `YAAAaQk=` *Powers on the card*
 * device: `scr` method: `power_off` params: empty
 * device: `nfc` method: `c_apdu` params: base64 encoded APDU command. Response: base64 encoded APDU response. 
