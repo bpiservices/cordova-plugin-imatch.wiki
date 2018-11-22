@@ -12,3 +12,4 @@ The iMatch device contains the NXP PN7120 NFC controller.
     * `SOD` returns a base64 encoded bytearray with the raw SOD data.
     * `DG1` returns a base64 encoded string with the raw DG1 data.
     * `DG2` returns a base64 encoded bytearray with the raw DG2 data.
+* device: `nfc` method: `mrtdread` params: string with mrz code. Response: four notifications with BAC result, SOD, DG1, DG2.
