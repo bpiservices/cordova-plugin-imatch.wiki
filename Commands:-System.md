@@ -17,5 +17,5 @@ The main iMatch device. Provides the following functions:
         - 6 (magenta)
         - 7 (white)
 * `flash` flashes 128 bytes to the firmware. The `params` format is a base64 string of the firmware bytes.
-    * `flash_loaded` flashes 128 bytes to the firmware. The `params` format is a 3-tuple `(total length, checksum, skip CRC)`.
+    * `flash_loaded` tells the device that the firmware upload is complete and to restart into the new version. The `params` format is a 3-tuple `(total length, checksum, skip CRC)`.
 * `firmware_update` tells the device to listen for raw bytes if `fastflash` is supported in the firmware. This can be determined from the response of the `info` method. The `params` format is a 3-tuple `(total length, checksum, skip CRC)`. Once in the raw bytes mode, the firmware can be transmitted 256 bytes at a time.
