@@ -1,5 +1,5 @@
 ### Fingerprint module
-The iMatch device contains the Safran Morphosmart CBM E3 Fingerprint Module.
+The iMatch3 device contains the Safran Morphosmart CBM E3 Fingerprint Module.
 
 ### Commands
 * device: `fpr` method: `power_on` params: empty. Response: JSON string with product model numer, serial number, software version.
