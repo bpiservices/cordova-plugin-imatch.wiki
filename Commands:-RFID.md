@@ -16,6 +16,8 @@ The iMatch device contains the NXP PN7120 NFC controller.
         * include the first 2 - 4 header bytes of `SOD`, `DG1` and `DG2` in the response notifications
     * `APDU logging` string with `1` for true, `0` for false
         * send notifications containing the APDU transactions
+    * `chip authentication` string with `1` for true, `0` for false
+        * perform chip authentication
     * Response: `1` if BAC succeeded, `0` if BAC failed or timeout (20s) or `error` string if an error occurred.
 * device: `nfc` method: `read` params: string with the following options:
     * `EFCOM` returns a base64 encoded bytearray with the raw EFCOM data.
@@ -32,4 +34,6 @@ The iMatch device contains the NXP PN7120 NFC controller.
         * include the first 2 - 4 header bytes of `SOD`, `DG1` and `DG2` in the response notifications
     * `APDU logging` string with `1` for true, `0` for false
         * send notifications containing the APDU transactions 
+    * `chip authentication` string with `1` for true, `0` for false
+        * perform chip authentication
     * Response: notifications with `BAC result`, `EFCOM`, `SOD`, `DG1`, `DG2`.
